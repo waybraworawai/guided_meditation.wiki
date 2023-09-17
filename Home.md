@@ -3,7 +3,7 @@ ChatGPT knows how to keep it fresh despite not having information on current web
 ```
 Dear [Recipient's Name],
 
-I hope this email finds you well. I am inquiring about the trailer for the film titled "The Man for the Job." 
+I hope this email finds you well. I am inquiring about the trailer for the film titled "The Man for the Job."  
 I am interested in obtaining information about the trailer's release date, the cast members featured in it, 
 any noteworthy plot teasers, and where I can watch it.
 
